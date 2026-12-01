@@ -1,6 +1,8 @@
 # Patient-Satisfaction-Analysis
 Taking patient's data and finding relationships between bad satisfaction ratings and data gathered from their stay.
 
+[![Dashboard Preview](Satisfation_Dashboard.png)](https://public.tableau.com/app/profile/tyler.thomas5384/viz/PatientSatisfactionAnalysis_17961470377290/SatisfactionAnalysis?publish=yes)
+
 ## Overview
 This project uses the data set to find see if there are any relationships that cause the negative ratings for the hospital given by patients.
 
