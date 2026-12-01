@@ -17,3 +17,4 @@ This project uses the data set to find see if there are any relationships that c
 ## Repository Navigation
 *  `sql/patient_satisfacition_exploration.sql` : Shows queries used to explore and aggregate the patient data.
 *  `Satisfation_Dashboard.png` : The dashboard to visually the statistics supporting the reports.
+*  `hospital data analysis.csv` : The dataset used for this project.
