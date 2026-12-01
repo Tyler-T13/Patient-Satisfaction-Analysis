@@ -1,3 +1,4 @@
+-- Exploring and Navigation
 SELECT * FROM patients;
 
 SELECT ROUND(AVG(age))
@@ -25,7 +26,7 @@ GROUP BY `Procedure`
 ORDER BY  average_satisfaction ASC, average_stay_len DESC;
 
 
-
+-- Finding and delving into relationships based around satisfaction
 
 
 SELECT `Procedure`, 
@@ -71,6 +72,7 @@ FROM patients
 GROUP BY Satisfaction
 ORDER BY  Satisfaction ASC;
 
+
 SELECT gender,
 ROUND(AVG(satisfaction)) AS average_satisfaction, ROUND(AVG(length_of_stay)) AS average_stay_len,  COUNT(*) AS patient_count
 FROM patients
@@ -89,6 +91,8 @@ SELECT
 GROUP BY `condition`, age
 ORDER BY  `condition`, age  DESC;
 
+-- After finding the connections between satisfaction, age, procedure, and length of stay I put them into a singular query
+
 SELECT
 	`Procedure`,
 	CASE
@@ -100,6 +104,8 @@ SELECT
     FROM patients
 GROUP BY `Procedure`, age
 ORDER BY  `Procedure`, age  DESC;
+
+-- Double checking conditions 
 
 SELECT *
 FROM patients
