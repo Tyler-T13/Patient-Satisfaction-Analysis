@@ -16,13 +16,13 @@ This project uses the data set to find see if there are any relationships that c
   My goal was to conduct an investigation on the relationship between the lower ratings given by the patients of the hospital and the other data provided to me and to provide a solution or a suggestion into making steps towards fixing the issue.
 ## Understanding
 *   Introduced and familiarized myself with the data I would be working with using Excel.
-*   Took it to SQL to begin to identify the relevant variables, age, length of stay, satisfaction, cost, outcome, and readmissions due to them being typically in relation to bad satisfaction rates.
+*   Took it to SQL to begin to identify the relevant variables, age, length of stay, satisfaction, cost, outcome, and readmissions due to them being potentially in relation to bad satisfaction rates.
 *   After gathering the information and getting used to navigating and understanding the data I prepared for analysis.
 
 ## SQL Analysis
 *  Began analysis by querying satisfaction rates based around patient age and cost to confirm or rule out the typical suspects and while age does share a relationship with patient satisfaction, cost does not.
 *  Turning my attention towards length of stay, I look for the average length a patient stays at the hospital based of their condition and a separate query for procedure and with them both having similar findings.
-*  To see whether procedure and condition are more consistent or if they're even apart of the relationship, I query them more along side the other points of interest as well as other demographics to rule them out as well (age and gender) it would seem that while condition is similar to procedure in the way they both support the idea that age and length of stay all contribute towards the negative ratings given by the patients, procedure is far more reliable and consistent than condition is.
+*  To see whether procedure and condition are more consistent or if they're even apart of the relationship, I query them more along side the other points of interest as well as other demographics to rule them out as well (age and gender) it would seem that while condition is similar to procedure in the way they both support the relationship between age, length of stay, and lower satisfaction ratings, procedure is far more reliable and consistent than condition is.
 
 ## Data Visualization
 *  Brought my findings into Tableau
