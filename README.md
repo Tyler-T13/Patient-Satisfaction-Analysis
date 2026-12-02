@@ -30,7 +30,7 @@ This project uses the data set to find see if there are any relationships that c
 *  Put them together in a dashboard as well as providing filters to look at certain age groups, procedures, and satisfaction rating
 
 ## Report & Findings
-* **Key Findings: Older patients that undergo procedures with longer hospital stay periods typically are leaving the negative results.
+* **Key Findings: Older patients undergoing procedures associated with longer hospital stay periods tend to report lower satisfaction ratings.
 * **Interpretation: The relationships between stay period, age, and procedure are far more consistent and reliably supporting the idea of it being cause of negative results over anything else, even when trying it with condition instead of procedure.
 * Recommendations: We don't yet know the cause only that there is a pattern, I would recommend to start including an option post-discharge surveys that asks what exactly went wrong during the patient's stay, giving them more room to express themselves and allowing us to further identify the problem. I also would recommend looking into our elderly patients that experience longer stay periods post-procedure and to see if their needs are not being properly taken care of.
 
